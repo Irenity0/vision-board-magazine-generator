@@ -1,0 +1,46 @@
+{
+  "name": "vision-board-magazine-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource/bodoni-moda": "^6.0.0",
+    "@fontsource/caveat": "^6.0.1",
+    "@fontsource/chakra-petch": "^6.0.1",
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/dm-serif-display": "^6.0.0",
+    "@fontsource/eb-garamond": "^6.0.1",
+    "@fontsource/fraunces": "^6.0.2",
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/italiana": "^6.0.0",
+    "@fontsource/jost": "^6.0.0",
+    "@fontsource/karla": "^6.0.0",
+    "@fontsource/lato": "^6.0.1",
+    "@fontsource/pinyon-script": "^6.0.1",
+    "@fontsource/playfair-display": "^6.0.1",
+    "@fontsource/space-grotesk": "^6.0.1",
+    "@fontsource/special-elite": "^6.0.0",
+    "@fontsource/syne": "^6.0.0",
+    "html-to-image": "^2.3.64",
+    "idb": "^8.0.4",
+    "jspdf": "^4.2.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
